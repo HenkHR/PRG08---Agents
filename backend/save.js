@@ -5,7 +5,6 @@ import { FaissStore } from "@langchain/community/vectorstores/faiss";
 import { getMarkdownFiles, originalsDir } from "./originals.js";
 
 const embeddings = new AzureOpenAIEmbeddings({
-    temperature: 0,
     azureOpenAIApiEmbeddingsDeploymentName: process.env.AZURE_OPENAI_API_EMBEDDINGS_DEPLOYMENT_NAME,
 });
 
